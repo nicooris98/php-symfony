@@ -1,0 +1,9 @@
+parameters:
+    database_driver: pdo_oci
+    database_host: oracle
+    database_port: 1521
+    database_name: ORCLCDB.localdomain   # ajusta service name / SID según tu imagen Oracle (ver abajo)
+    database_user: system
+    database_password: Oracle123
+    secret: ThisTokenIsNotSoSecretChangeIt
+    database_charset: AL32UTF8
